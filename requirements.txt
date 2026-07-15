@@ -1,0 +1,13 @@
+google-api-python-client
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+python-dotenv
+scikit-learn
+nltk
+vaderSentiment
+textblob
+matplotlib
+seaborn
+jupyter
